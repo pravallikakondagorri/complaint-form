@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Complaint Management</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Student<span>Care</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#complaint">Complaint Form</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>Student Support System</h1>
+                <p>Your voice matters. Let us help you resolve your concerns efficiently.</p>
+                <a href="#complaint" class="btn-primary">File a Complaint</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Complaint Form Section -->
+    <section id="complaint" class="section container">
+        <div class="section-title">
+            <h2>Student Complaint Form</h2>
+            <div class="underline"></div>
+        </div>
+
+        <div class="form-container">
+            <form id="complaintForm" novalidate>
+                <div class="form-grid">
+                    <!-- Name -->
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Enter your full name">
+                        <small class="error-msg">Name is required (Letters only)</small>
+                    </div>
+
+                    <!-- Roll Number -->
+                    <div class="form-group">
+                        <label for="roll">Roll Number</label>
+                        <input type="text" id="roll" placeholder="Enter your roll number">
+                        <small class="error-msg">Roll number is required</small>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="example@university.com">
+                        <small class="error-msg">Enter a valid email address</small>
+                    </div>
+
+                    <!-- Phone -->
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" placeholder="10-digit mobile number">
+                        <small class="error-msg">Enter exactly 10 digits</small>
+                    </div>
+
+                    <!-- Department -->
+                    <div class="form-group">
+                        <label for="dept">Department</label>
+                        <select id="dept">
+                            <option value="">Select Department</option>
+                            <option value="CS">Computer Science</option>
+                            <option value="IT">Information Technology</option>
+                            <option value="ME">Mechanical Engineering</option>
+                            <option value="EE">Electrical Engineering</option>
+                        </select>
+                        <small class="error-msg">Please select a department</small>
+                    </div>
+
+                    <!-- Category -->
+                    <div class="form-group">
+                        <label for="category">Complaint Category</label>
+                        <select id="category">
+                            <option value="">Select Category</option>
+                            <option value="Academic">Academic</option>
+                            <option value="Facility">Facility/Infrastructure</option>
+                            <option value="Hostel">Hostel</option>
+                            <option value="Other">Other</option>
+                        </select>
+                        <small class="error-msg">Please select a category</small>
+                    </div>
+
+                    <!-- Date -->
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date">
+                        <small class="error-msg">Select a valid date</small>
+                    </div>
+                </div>
+
+                <!-- Description -->
+                <div class="form-group">
+                    <label for="description">Complaint Description</label>
+                    <textarea id="description" rows="5" placeholder="Describe your issue in detail..."></textarea>
+                    <div class="char-counter"><span id="charCount">0</span>/500 characters (Min 20)</div>
+                    <small class="error-msg">Description must be at least 20 characters</small>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="btn-submit">Submit Complaint</button>
+                    <button type="reset" class="btn-reset" id="resetBtn">Reset</button>
+                </div>
+            </form>
+            <div id="successMessage" class="success-box">
+                <i class="fas fa-check-circle"></i> Your complaint has been submitted successfully!
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <section id="gallery" class="section bg-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Campus Gallery</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="gallery-grid">
+                <!-- Using placeholder images from Unsplash -->
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3tE8oYGJcW85Mn04PA76a3muMOtqLfWEpRLrKC6ytJA&s" alt="Campus Building">
+                    <div class="caption">Main Academic Block</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpa6kco4ONF8-dwhuz2tJxxSCS_OHAbJ7-wCWx41CgNA&s=10" alt="Library">
+                    <div class="caption">Central Library</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq5fKv7g5iWQjVnlSKrE5ohTmsUCppX9w9zDWi1XEhYA&s=10" alt="Lab">
+                    <div class="caption">Advanced Computer Lab</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ__x_SqFDsY95stn7vfHZH2n2uzNYotj7oBiXvFC6rBw&s=10" alt="Ground">
+                    <div class="caption">Student play ground</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4CgERGDZxNxydIWmqDthwzTRA5CRSgARcYNWuWRUVjA&s=10" alt="Auditorium">
+                    <div class="caption">Main Auditorium</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?q=80&w=400" alt="Workshop">
+                    <div class="caption">Innovation Center</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzBXV06W-5VTYZH7k6ha2yhpupl6e-CZClA_Z7JlZSXQ&s=10" alt="hostel">
+                    <div class="caption">Student hostel</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFjePBoXaiiVqa7CzI8vKMYel_MVD5RnA4SwtXSja2lg&s=10" alt="LOGO">
+                    <div class="caption">Campus Logo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+        <div class="section-title">
+            <h2>Contact Us</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="contact-info">
+            <div class="contact-card">
+                <i class="fas fa-map-marker-alt"></i>
+                <p>JNTU-GV VIZIANAGARAM</p>
+            </div>
+            <div class="contact-card">
+                <i class="fas fa-envelope"></i>
+                <p>jntugv@2026</p>
+            </div>
+            <div class="contact-card">
+                <i class="fas fa-phone"></i>
+                <p>9876543210</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 StudentCare Portal. All Rights Reserved.</p>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/precious___girls____04?igsh=c3EzMmFhNGloOTM2"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.linkedin.com/in/pravallikakondagorri"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.linkedin.com/in/pravallikakondagorri"><i class="fab fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/precious___girls____04?igsh=c3EzMmFhNGloOTM2"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox">&times;</span>
+        <img class="lightbox-content" id="lightboxImg">
+        <div id="lightboxCaption"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
